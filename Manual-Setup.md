@@ -1,10 +1,10 @@
-1. Prepare SD Card
+**1. Prepare SD Card**
 
 * Download the latest [Raspbian Lite](https://www.raspberrypi.org/downloads/raspbian/).
 * Flash the Raspian image to your Micro SD card. [Etcher](https://www.balena.io/etcher/) is a great choice.
 * Pop the SD into your Pi Zero and boot it up.  
 
-2. Configure the Pi
+**2. Configure the Pi**
 
 * Login using the default password `raspberry`.
 * Run `sudo raspi-config` 
@@ -13,7 +13,7 @@
 * Navigate back to the main screen and click `<Finish>` to exit the configuration menu.
 * It should then prompt you to reboot your Pi Zero. If not, reboot it using `sudo reboot`.
 
-3. Setup OPZgo
+**3. Setup OPZgo**
 
 Once booted back up, run the following commands to setup OPZgo:
 
