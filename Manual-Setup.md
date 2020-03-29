@@ -1,5 +1,3 @@
-## Manual Setup
-
 1. Prepare SD Card
 
 * Download the latest [Raspbian Lite](https://www.raspberrypi.org/downloads/raspbian/).
